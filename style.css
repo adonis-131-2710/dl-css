@@ -943,6 +943,7 @@ u {
     }
     .box3 {
         width: 95%;
+        margin-bottom: 96px;
         max-width: 1596px;
         position: relative;
         .icon-abstr {
